@@ -1,0 +1,7 @@
+FROM alpine:3.20
+RUN apk add --no-cache ca-certificates
+WORKDIR /app
+COPY bin/account-book-api-linux /app/account-book-api
+RUN chmod +x /app/account-book-api
+EXPOSE 8013
+ENTRYPOINT ["/app/account-book-api"]

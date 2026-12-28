@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+!deploy/.env.production.example
+.dummy.jwt
+*.exe
+*.exe~
+/bin
+/tmp
+*.out

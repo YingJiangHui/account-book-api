@@ -1,0 +1,4 @@
+.git
+bin/account-book-api.exe
+*.exe
+.env
